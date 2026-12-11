@@ -1,55 +1,10 @@
 Bonjour [Prénom],
 
-Dans le cadre des travaux préparatoires au reporting réglementaire ALMA, nous avons réalisé une première analyse visant à évaluer la disponibilité des données demandées dans nos systèmes RFA et KYC.
+La grande majorité des données demandées correspond à des données calculées, les indicateurs reposant principalement sur des comptages, des regroupements ou des agrégations de données sources.
 
-Vous trouverez ci-dessous une synthèse de la démarche suivie ainsi que des principaux résultats obtenus.
+J'ai ajouté une colonne dans le fichier Excel pour distinguer les données brutes (*Raw data*) des données calculées et apporter davantage de visibilité sur ce point.
 
-**1. Méthodologie**
+À noter que, pour certaines données, la difficulté ne porte pas nécessairement sur le calcul en lui-même, mais plutôt sur l'identification des données sources qui permettraient d'atteindre le niveau de détail attendu.
 
-L'analyse a été menée à partir des définitions des données figurant dans les différents templates du reporting, avec pour objectif d'identifier leur disponibilité dans nos systèmes.
-
-Pour cela, plusieurs travaux ont été réalisés :
-- **RFA :** plusieurs échanges avec Nathalie ont permis d'identifier les données disponibles dans le système, de confronter les définitions aux données existantes et de préciser leur niveau de disponibilité.
-- **KYC :** un échange avec [Nom] nous a permis de mieux comprendre les données disponibles dans le système et d'identifier les possibilités de correspondance avec les informations demandées.
-- **Analyse croisée :** pour chaque donnée, nous avons également étudié la nécessité éventuelle de combiner les informations provenant de RFA et de KYC pour répondre au besoin.
-
-À noter que cette première analyse a été réalisée sans workshop dédié avec les Business Experts pour chacun des templates. Elle repose donc principalement sur les définitions actuellement disponibles et les recherches effectuées auprès des équipes RFA et KYC.
-
-Par ailleurs, les discussions récentes concernant le périmètre et le scope attendu du reporting ont mis en évidence certains besoins de clarification. Ces éléments pourraient avoir un impact sur l'interprétation de certaines données, notamment sur la partie Product, et donc conduire à ajuster certaines conclusions. Des précisions complémentaires sur les définitions et les concepts attendus pourraient également être nécessaires.
-
-**2. Résultats globaux**
-
-Sur les [X] données recensées dans les différents templates, voici la répartition obtenue :
-
-| Catégorie | Nombre de données |
-|---|---:|
-| Total des données demandées | [X] |
-| Données déclaratives | [X] |
-| Données disponibles dans nos systèmes | [X] |
-| Données non disponibles dans nos systèmes | [X] |
-
-Les données déclaratives correspondent aux informations pour lesquelles une réponse manuelle est attendue, généralement sous la forme de questions à choix multiples (par exemple oui/non), de commentaires ou de champs à compléter directement dans les templates.
-
-Nous avons choisi de les isoler du calcul du taux de disponibilité, dans la mesure où elles ne correspondent pas à des données que l'on peut rechercher directement dans nos systèmes.
-
-Ainsi, le taux de disponibilité est calculé uniquement sur les données non déclaratives, selon la formule suivante :
-
-**Taux de disponibilité = Données disponibles dans nos systèmes / (Données disponibles + Données non disponibles)**
-
-Le taux de disponibilité global obtenu est donc de **[XX %]**.
-
-**3. Détail de l'analyse**
-
-Le fichier Excel joint reprend l'ensemble des données analysées, avec le détail de nos conclusions pour chaque template.
-
-Pour chaque donnée, vous retrouverez notamment :
-- Son statut de disponibilité (oui/non).
-- Le système source identifié : RFA, KYC ou une combinaison des deux.
-- Les éventuelles précisions et commentaires permettant de comprendre notre appréciation.
-
-Le fichier permet ainsi de retrouver le détail des recherches effectuées et les éléments ayant conduit à notre évaluation.
-
-Bien entendu, ces résultats constituent une première évaluation de la disponibilité des données, qui pourra être affinée à mesure que le périmètre et les besoins métier seront précisés.
-
-Cordialement,  
-[Signature]
+Bonne journée,  
+Anthony
