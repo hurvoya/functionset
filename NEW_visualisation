@@ -1,10 +1,10 @@
 Bonjour [Prénom],
 
-La grande majorité des données demandées correspond à des données calculées, les indicateurs reposant principalement sur des comptages, des regroupements ou des agrégations de données sources.
+J'ai fait un point avec Hassan afin de revoir les éléments relatifs aux données clients et de confronter notre analyse avec les travaux qu'il avait réalisés sur ce sujet, notamment concernant l'identification des clients actifs.
 
-J'ai ajouté une colonne dans le fichier Excel pour distinguer les données brutes (*Raw data*) des données calculées et apporter davantage de visibilité sur ce point.
+Nous en avons également profité pour identifier les données disponibles dans ORUS. J'ai donc ajouté une colonne dédiée dans le fichier Excel, avec quelques précisions sur les tables ORUS pertinentes.
 
-À noter que, pour certaines données, la difficulté ne porte pas nécessairement sur le calcul en lui-même, mais plutôt sur l'identification des données sources qui permettraient d'atteindre le niveau de détail attendu.
+Globalement, les informations disponibles dans ORUS sont assez similaires à celles que nous retrouvons dans RFA. J'ai néanmoins souhaité intégrer ces éléments pour enrichir l'analyse et disposer d'une vision plus complète des sources potentiellement mobilisables pour un futur use case.
 
 Bonne journée,  
 Anthony
