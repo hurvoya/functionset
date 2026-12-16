@@ -1,10 +1,62 @@
-Bonjour [Prénom],
 
-J'ai fait un point avec Hassan afin de revoir les éléments relatifs aux données clients et de confronter notre analyse avec les travaux qu'il avait réalisés sur ce sujet, notamment concernant l'identification des clients actifs.
+import pandas as pd
 
-Nous en avons également profité pour identifier les données disponibles dans ORUS. J'ai donc ajouté une colonne dédiée dans le fichier Excel, avec quelques précisions sur les tables ORUS pertinentes.
+# Copie du DataFrame
+df_2026 = df_merge.copy()
 
-Globalement, les informations disponibles dans ORUS sont assez similaires à celles que nous retrouvons dans RFA. J'ai néanmoins souhaité intégrer ces éléments pour enrichir l'analyse et disposer d'une vision plus complète des sources potentiellement mobilisables pour un futur use case.
+# Conversion de la date si nécessaire
+df_2026["date fin de mois"] = pd.to_datetime(
+    df_2026["date fin de mois"]
+)
 
-Bonne journée,  
-Anthony
+# Filtre sur l'année 2026
+df_2026 = df_2026[
+    df_2026["date fin de mois"].dt.year == 2026
+]
+
+# Fonction de calcul du taux de remplissage
+def taux_remplissage(df, colonne_commercial, nom_colonne):
+
+    tableau = (
+        df.groupby("date fin de mois")
+        .agg(
+            nombre_demandes=(colonne_commercial, "count"),
+            demandes_avec_commercial=(
+                colonne_commercial,
+                lambda x: (x != 0).sum()
+            )
+        )
+        .reset_index()
+    )
+
+    tableau["taux_remplissage"] = (
+        tableau["demandes_avec_commercial"]
+        / tableau["nombre_demandes"]
+    )
+
+    tableau["taux_remplissage"] = (
+        tableau["taux_remplissage"] * 100
+    ).round(1)
+
+    return tableau.rename(columns={
+        "demandes_avec_commercial": nom_colonne
+    })
+
+
+# Tableau commercial suiveur
+df_suiveur = taux_remplissage(
+    df_2026,
+    "ID commercial suiveur",
+    "demandes_avec_commercial_suiveur"
+)
+
+# Tableau commercial à l'origine
+df_origine = taux_remplissage(
+    df_2026,
+    "ID commercial à l'origine",
+    "demandes_avec_commercial_origine"
+)
+
+# Affichage
+display(df_suiveur)
+display(df_origine)
